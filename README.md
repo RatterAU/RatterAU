@@ -9,7 +9,7 @@ Swift and Kotlin, mostly. Everything here runs on the device, talks straight to 
 <table>
 <tr>
 <td width="200" valign="top">
-<a href="https://github.com/RatterAU/Alembic"><img src="https://raw.githubusercontent.com/RatterAU/Alembic/main/docs/screenshots/media.png" width="190" alt="Alembic: Spring, a Blender open movie, looked up with its quality and container choices, and a Download bar showing the format and size before you download"></a>
+<a href="https://github.com/RatterAU/Alembic"><img src="https://raw.githubusercontent.com/RatterAU/Alembic/main/docs/screenshots/media-1.1.png" width="190" alt="Alembic: Spring, a Blender open movie, looked up with its quality and container choices, and a Download bar showing the format and size before you download"></a>
 </td>
 <td valign="top">
 
