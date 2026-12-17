@@ -9,7 +9,7 @@ Swift and Kotlin, mostly. Everything here runs on the device, talks straight to 
 <table>
 <tr>
 <td width="200" valign="top">
-<a href="https://github.com/RatterAU/Alembic"><img src="https://raw.githubusercontent.com/RatterAU/Alembic/main/docs/screenshots/media-dark.png" width="190" alt="Alembic in dark mode: Spring, a Blender open movie, looked up with its quality, codec and container choices"></a>
+<a href="https://github.com/RatterAU/Alembic"><img src="https://raw.githubusercontent.com/RatterAU/Alembic/main/docs/screenshots/media.png" width="190" alt="Alembic: Spring, a Blender open movie, looked up with its quality and container choices, and a Download bar showing the format and size before you download"></a>
 </td>
 <td valign="top">
 
@@ -19,7 +19,9 @@ Any video, straight onto your iPhone. No computer, no cable, no dodgy websites.
 
 Getting a video onto your phone usually means opening the laptop, fighting a downloader site full of ads and fake buttons for a file in whatever quality it felt like, then a cable, AirDrop or a round trip through the cloud. Ten minutes and two devices for one video. So I built the proper way: copy the link, paste it, tap Download, done.
 
-It's the real yt-dlp running on the phone itself, with FFmpeg compiled in and YouTube's challenges solved in a locked-down WebKit page. Any quality, codec or container, audio only, a clip by time or chapter, whole playlists. Cover art, chapters and subtitles go into the file, and SponsorBlock cuts the sponsors out without re-encoding.
+It's the real yt-dlp running on the phone itself, with FFmpeg compiled in and YouTube's challenges solved in a locked-down WebKit page. Any quality, codec or container, audio only, a clip by time or chapter, whole playlists, with the exact size shown before you tap Download. Cover art, chapters and subtitles go into the file, and SponsorBlock cuts the sponsors out without re-encoding.
+
+Version 1.1 gave it a calmer design in Light and Dark, a new icon, plain-English errors, and screens that hold up at the largest text sizes.
 
 No accounts, no ads, no server. yt-dlp keeps itself current, from signature-checked official releases only.
 
