@@ -53,11 +53,11 @@ Quote tiles, the live ratio, a depth picker and the strike ladder with the spot 
 </tr>
 <tr>
 <td width="200" valign="top">
-<a href="https://github.com/RatterAU/basis"><img src="https://raw.githubusercontent.com/RatterAU/basis/main/docs/card.svg" width="190" alt="BASIS average cost card"></a>
+<a href="https://github.com/RatterAU/basis"><img src="https://raw.githubusercontent.com/RatterAU/basis/main/docs/card.svg?v=2" width="190" alt="Basis: an average cost of $1.25 on a curve falling toward the buy price"></a>
 </td>
 <td valign="top">
 
-### [BASIS](https://github.com/RatterAU/basis)
+### [Basis](https://github.com/RatterAU/basis)
 
 What the position actually cost you, and what the next buy does to it.
 
