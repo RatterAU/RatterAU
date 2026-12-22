@@ -9,7 +9,7 @@ Swift and Kotlin, mostly. Everything here runs on the device, talks straight to 
 <table>
 <tr>
 <td width="200" valign="top">
-<a href="https://github.com/RatterAU/Alembic"><img src="https://raw.githubusercontent.com/RatterAU/Alembic/main/docs/screenshots/media-1.1.png" width="190" alt="Alembic: Spring, a Blender open movie, looked up with its quality and container choices, and a Download bar showing the format and size before you download"></a>
+<a href="https://github.com/RatterAU/Alembic"><img src="https://raw.githubusercontent.com/RatterAU/Alembic/main/docs/screenshots/media-1.2.png" width="190" alt="Alembic: Spring, a Blender open movie, looked up, with a row of qualities and their sizes above a Download button"></a>
 </td>
 <td valign="top">
 
@@ -21,11 +21,11 @@ Getting a video onto your phone usually means opening the laptop, fighting a dow
 
 It's the real yt-dlp running on the phone itself, with FFmpeg compiled in and YouTube's challenges solved in a locked-down WebKit page. Any quality, codec or container, audio only, a clip by time or chapter, whole playlists, with the exact size shown before you tap Download. Cover art, chapters and subtitles go into the file, and SponsorBlock cuts the sponsors out without re-encoding.
 
-Version 1.1 gave it a calmer design in Light and Dark, a new icon, plain-English errors, and screens that hold up at the largest text sizes.
+Version 1.2 lists each quality with its size, keeps your queue if iOS closes the app, picks partly downloaded files up where they stopped, and remembers where you got to in a video.
 
 No accounts, no ads, no server. yt-dlp keeps itself current, from signature-checked official releases only.
 
-[How to install](https://github.com/RatterAU/Alembic#install-it) · iPhone app, no App Store listing. Add my [LiveContainer source](https://ratterau.github.io/apps/) and install it from there.
+[How to install](https://github.com/RatterAU/Alembic#install) · iPhone app, no App Store listing. Add my [LiveContainer source](https://ratterau.github.io/apps/) and install it from there.
 
 `SwiftUI` · `Python 3.13` · `yt-dlp` · `FFmpeg` · `WebKit`
 
