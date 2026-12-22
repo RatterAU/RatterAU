@@ -33,7 +33,7 @@ No accounts, no ads, no server. yt-dlp keeps itself current, from signature-chec
 </tr>
 <tr>
 <td width="200" valign="top">
-<a href="https://github.com/RatterAU/tenfold"><img src="https://raw.githubusercontent.com/RatterAU/tenfold/main/docs/chain.png" width="190" alt="TENFOLD strike ladder"></a>
+<a href="https://github.com/RatterAU/tenfold"><img src="https://raw.githubusercontent.com/RatterAU/RatterAU/main/docs/tenfold-card.png" width="190" alt="TENFOLD on a phone: live SPX and SPY quotes, the ratio, and the strike ladder with the spot band"></a>
 </td>
 <td valign="top">
 
