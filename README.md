@@ -9,7 +9,7 @@ Swift and Kotlin, mostly. Everything here runs on the device, talks straight to 
 <table>
 <tr>
 <td width="200" valign="top">
-<a href="https://github.com/RatterAU/Alembic"><img src="https://raw.githubusercontent.com/RatterAU/Alembic/main/docs/screenshots/media-1.2.png" width="190" alt="Alembic: Spring, a Blender open movie, looked up, with a row of qualities and their sizes above a Download button"></a>
+<a href="https://github.com/RatterAU/Alembic"><picture><source srcset="https://github.com/RatterAU/Alembic/raw/main/docs/promo/alembic-film-2-portrait.avif" type="image/avif"><img src="https://raw.githubusercontent.com/RatterAU/Alembic/main/docs/screenshots/media-1.2.png" width="190" alt="Alembic: Spring, a Blender open movie, looked up, with a row of qualities and their sizes above a Download button"></picture></a>
 </td>
 <td valign="top">
 
@@ -25,7 +25,7 @@ Version 1.2 lists each quality with its size, keeps your queue if iOS closes the
 
 No accounts, no ads, no server. yt-dlp keeps itself current, from signature-checked official releases only.
 
-[How to install](https://github.com/RatterAU/Alembic#install) · iPhone app, no App Store listing. Add my [LiveContainer source](https://ratterau.github.io/apps/) and install it from there.
+[How to install](https://github.com/RatterAU/Alembic#install) · iPhone app, no App Store listing. Add my [LiveContainer source](https://ratterau.github.io/apps/) and install it from there. [Watch the film with sound](https://github.com/RatterAU/Alembic/blob/main/docs/promo/alembic-film-2.mp4).
 
 `SwiftUI` · `Python 3.13` · `yt-dlp` · `FFmpeg` · `WebKit`
 
